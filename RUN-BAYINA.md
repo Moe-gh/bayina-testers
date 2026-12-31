@@ -2,7 +2,7 @@
 
 ```bash
 gh workflow run agent-testers.yml \
-  -f source_repo=Moe-gh/ERTHI -f app_id=sa.erthi.app \
+  -f source_repo=Moe-gh/ERTHI -f app_id=sa.bayina.app \
   -f android_build='npm ci --ignore-scripts --no-audit --no-fund && ERTH_DEMO=1 npx vite build --outDir dist-app && npx cap sync android && cd android && ./gradlew --no-daemon assembleDebug' \
   -f apk_path=android/app/build/outputs/apk/debug/app-debug.apk \
   -f ios_build="npm ci --ignore-scripts --no-audit --no-fund && ERTH_DEMO=1 npx vite build --outDir dist-app && npx cap sync ios && xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build" \
