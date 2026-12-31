@@ -15,11 +15,11 @@ gh workflow run agent-testers.yml \
 - المفتاح الخاص لفك التقارير عند Claude فقط، مو في المستودع.
 - التطبيق المفحوص = النسخة التجريبية (بيانات وهمية)، ما يتصل بأي خادم.
 
-## الفحص الكبير قبل رفع التطبيق للمتجر (10 مختبرين)
+## الفحص الكبير قبل رفع التطبيق للمتجر (12 مختبرًا: 6 أندرويد و6 آيفون)
 
 من صفحة Actions ← Agent testers ← Run workflow، غيّر خانتين بس:
 - Android personas: `layla,anna,saad,hessa,faisal,noura`
-- iOS personas: `amira,clara,abdullah,reem`
+- iOS personas: `amira,clara,abdullah,reem,khalid,lama`
 
 | المختبر | الجهاز | وش يفحص |
 | --- | --- | --- |
@@ -33,5 +33,7 @@ gh workflow run agent-testers.yml \
 | clara | iPhone SE | الشاشة الصغيرة |
 | abdullah | iPhone 16 Pro Max، وضع ليلي | السحوبات والأرقام والمهام ومطابقة الكشف |
 | reem | iPad mini، خط كبير جدًا | وريثة: الكشف والمستندات والرد على قرار |
+| khalid | iPhone 16، تقليل الحركة | مدير تركة: وريث جديد والأنصبة ومصروف على الأبناء |
+| lama | iPhone 16 Plus، تباين عالٍ وخط كبير جدًا | وريثة: طلب سحب وفاتورة ومتابعتها |
 
 كل مختبر يصرف من حد استخدام Claude، فالفحص الكبير مرة قبل كل رفع للمتجر، والعادي بالأربعة الأساسيين.

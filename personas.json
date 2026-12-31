@@ -268,5 +268,23 @@
     "locale": "ar-SA",
     "geo": [26.326, 43.975],
     "device": {"simulator": "iPad mini (A17 Pro)", "ios": 18, "text_size": "extra-large", "theme": "light"}
+  },
+  {
+    "id": "khalid",
+    "platform": "ios",
+    "profile": "Saudi estate manager, 42, reads Arabic, sets up a new family estate, turned on Reduce Motion.",
+    "goal": "As the estate manager: add a heir, calculate the shares, and record one expense charged to the sons only (الأبناء). Check that each son's share of the expense and the statement are right.",
+    "locale": "ar-SA",
+    "geo": [24.7136, 46.6753],
+    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "large", "theme": "light", "reduce_motion": true}
+  },
+  {
+    "id": "lama",
+    "platform": "ios",
+    "profile": "Saudi heir, 29, reads Arabic, low vision, uses Increase Contrast and bigger text on a large iPhone.",
+    "goal": "As the heir: send a withdrawal request and an invoice she paid for the estate from her requests (طلباتي), then check their status. Report anything hard to read in high contrast.",
+    "locale": "ar-SA",
+    "geo": [21.5433, 39.1728],
+    "device": {"simulator": "iPhone 16 Plus", "ios": 18, "text_size": "extra-large", "theme": "light", "increase_contrast": true}
   }
 ]
